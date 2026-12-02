@@ -58,8 +58,10 @@ The dashboard is designed to answer:
 | Key fields | Category, Sub-Category, Region, City, Customer, Order Date, Order ID, Sales, Profit, Quantity |
 
 ## Dashboard Preview
+## Dashboard Preview
 
 ![Dashboard Preview](dashboard-preview.png)
+
 
 ## Headline KPIs
 
