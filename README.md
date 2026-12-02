@@ -4,9 +4,9 @@
 
 **An interactive Excel dashboard analyzing four years of US retail sales, profitability, and regional performance**
 
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Pivot Tables](https://img.shields.io/badge/Pivot_Tables-Analysis-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+[![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)](SCT_DA_01.xlsx)
+[![Pivot Tables](https://img.shields.io/badge/Pivot_Tables-Analysis-blue?style=for-the-badge)](#methodology)
+[![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)](#analysis--findings)
 
 *SkillCraft Technology | Data Analyst Internship | Task 01*
 
@@ -152,10 +152,10 @@ The dashboard is designed to answer:
 ## Repository Structure
 
 ```
-superstore-sales-dashboard-excel/
-├── task_1_-skill_craft_technology_internship.xlsx   # Full workbook with dashboard
-├── dashboard-preview.png                            # Dashboard screenshot
-└── README.md                                        # Project documentation
+SCT_DA_01/
+├── SCT_DA_01.xlsx           # Full workbook with dashboard
+├── dashboard-preview.png    # Dashboard screenshot
+└── README.md                # Project documentation
 ```
 
 **Workbook sheets:** `Pivot_KPI` · `Pivot_Profit` · `Pivot_Orders` · `Pivot_Category_Profit` · `Sales Trend by Month` · `Pivot_Region_Sales` · `Pivot_Top5_Sales` · `cleaned superstore` · `DashBoard`
