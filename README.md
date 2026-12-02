@@ -57,7 +57,7 @@ The dashboard is designed to answer:
 | Size | 9,994 order line records |
 | Key fields | Category, Sub-Category, Region, City, Customer, Order Date, Order ID, Sales, Profit, Quantity |
 
-## Dashboard Preview
+
 ## Dashboard Preview
 
 ![Dashboard Preview](dashboard-preview.png)
@@ -175,7 +175,7 @@ SCT_DA_01/
 
 ## Author
 
-**B. Devi**
+**B. Devi**<br>
 Data Analyst Intern, SkillCraft Technology
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devi-bhimanathi-484341382/)
